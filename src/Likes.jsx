@@ -18,8 +18,8 @@ function Likes({ movies = [], setLikedMovies }) {
       {movies.map(movie => ( 
         <div key={movie.id} style={{ width: '200px', textAlign: 'center' }}>
           <img
-            src={movie.poster}
-            alt={movie.title}
+            src={movie.poster_path}
+            alt={movie.original_title}
           />
           <h3>{movie.title}</h3>
           <Checkbox {...label} icon={<DeleteOutlineIcon />} checkedIcon={<DeleteIcon />} onClick={() => {removeMovie(movie.id)}}/>
